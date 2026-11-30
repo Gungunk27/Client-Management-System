@@ -1,0 +1,8 @@
+{
+  "name": "WorkOS AI",
+  "description": "AI-powered Business Operating System for SaaS companies: projects, tasks, people intelligence, meeting extraction, and workflow automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
